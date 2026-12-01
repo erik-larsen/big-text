@@ -1,6 +1,3 @@
-[submodule "big-picture"]
-	path = big-picture
-	url = https://github.com/erik-larsen/big-picture.git
 [submodule "hepr"]
 	path = hepr
 	url = https://github.com/soadzoor/Highly-Efficient-PDF-Renderer.git

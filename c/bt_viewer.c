@@ -937,8 +937,9 @@ static void open_window(App *a)
         setenv("SDL_VIDEO_EGL_DRIVER", egl, 0);
     }
 #endif
+    SDL_SetHint(SDL_HINT_OPENGL_ES_DRIVER, "1"); /* get GLES2 context from ANGLE */
     SDL_Init(SDL_INIT_VIDEO | SDL_INIT_EVENTS);
-    SDL_SetHint(SDL_HINT_OPENGL_ES_DRIVER, "1");
+
     SDL_GL_SetAttribute(SDL_GL_CONTEXT_EGL, 1);
     SDL_GL_SetAttribute(SDL_GL_CONTEXT_PROFILE_MASK, SDL_GL_CONTEXT_PROFILE_ES);
     SDL_GL_SetAttribute(SDL_GL_CONTEXT_MAJOR_VERSION, 3);
@@ -949,6 +950,7 @@ static void open_window(App *a)
     SDL_GL_SetAttribute(SDL_GL_BLUE_SIZE, 8);
     SDL_GL_SetAttribute(SDL_GL_ALPHA_SIZE, 8);
     SDL_GL_SetAttribute(SDL_GL_DEPTH_SIZE, 24);
+
     int w = 1600, h = 1000;
 #ifndef __EMSCRIPTEN__
     SDL_Rect r;             /* a window the screen cannot hold is clamped to its work area */

@@ -8,7 +8,7 @@ Literata. fonts/Literata-Regular.ttf is the Regular instance at the 12 pt optica
 
 Will Dobbie's GPU text technique. The atlas format and the two-tier glyph design are described in his posts (https://wdobbie.com/post/gpu-text-rendering-with-vector-textures/, https://wdobbie.com/post/war-and-peace-and-webgl/) and are reimplemented here from those descriptions; no code or data of his is used.
 
-Submodules. big-picture (Erik Larsen, MIT), HEPR (soadzoor, MIT) and Slug (above) are pinned as git submodules and carry their own licence files; big-text reads them as references and does not copy their code beyond the Slug shader named above.
+Submodules. HEPR (soadzoor, MIT) and Slug (above) are pinned as git submodules and carry their own licence files; big-text reads them as references and does not copy their code beyond the Slug shader named above.
 
 makepad. The Studio code atlas's levels of detail are reimplemented from the public repository's history and Rik Arends' video (https://github.com/makepad/makepad, Makepad B.V., MIT by its LICENSE, its crates declaring MIT OR Apache-2.0); no code of it is used.
 

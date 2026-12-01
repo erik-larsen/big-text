@@ -282,7 +282,6 @@ What big-text reuses, with the licence and the way it is reused: pin (a submodul
 
 | Part | Author, licence | How it is reused |
 |---|---|---|
-| big-picture | Erik Larsen, MIT | pin |
 | makepad (public engine) | Makepad B.V., MIT by the repository's LICENSE; its crates declare MIT OR Apache-2.0 in their Cargo.toml, and the vendored libraries under `libs/` carry their own | reimplement: the levels of detail from the video and the commit messages, its private crates not used |
 | Slug | Eric Lengyel, MIT or Apache-2.0; patent US 10,373,352 dedicated to the public domain 2026-03-17 | pin at be3c13e; the pixel shader translated to GLSL in `shaders/vt_glyph.glsl` with the notice kept. The 2017 JCGT supplemental GLSL is under the journal's terms and is not used |
 | HEPR | soadzoor, MIT | pin at c81c326 (0.1.29); its stroke and fill shaders will be translated with their notices when the vector work starts |
@@ -317,5 +316,5 @@ big-text/
   fonts/                       JetBrains Mono NL and Literata, each with its OFL licence
   data/                        generated atlases (gitignored), the vector glyph caches and War and Peace
   .github/workflows/pages.yml  builds and publishes the live demo
-  big-picture/, hepr/, slug/   submodules, pinned
+  hepr/, slug/                 submodules, pinned
 ```
